@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The 14-Day Supercompensation Protocol</title>
+    <style>
+        :root {
+            --bg: #121212;
+            --card-bg: #1e1e1e;
+            --accent: #ffcc00;
+            --text: #e0e0e0;
+            --secondary: #888;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--accent);
+            margin-bottom: 40px;
+        }
+        h1 {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .philosophy {
+            background: linear-gradient(45deg, #2c2c2c, #1a1a1a);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent);
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            transition: transform 0.3s ease, border 0.3s ease;
+            border: 1px solid #333;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+        .week-tag {
+            display: inline-block;
+            background: var(--accent);
+            color: black;
+            padding: 5px 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            font-size: 0.8rem;
+        }
+        h3 { color: var(--accent); margin-top: 0; }
+        ul { padding-left: 20px; list-style-type: square; }
+        li { margin-bottom: 8px; }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--secondary);
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+        .slippage-box {
+            background: #332b00;
+            border: 1px dashed var(--accent);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>The Supercompensation Protocol</h1>
+        <p>40 Years of Experimentation | High-Intensity Recovery Logic</p>
+    </header>
+
+    <div class="philosophy">
+        <h3>The Core Philosophy</h3>
+        <p>This protocol prioritizes <strong>Systemic Recovery</strong> (CNS and Tendons) alongside muscular stimulation. By rotating heavy and medium loads over 21–28 days, we trigger supercompensation—allowing the body not just to repair, but to grow beyond its previous limits.</p>
+        <div class="slippage-box">
+            <strong>The "Slippage" Rule:</strong> Perform 3 working sets. The moment your reps drop on the 3rd set using the same weight, the muscle is fully stimulated. <strong>Stop.</strong> Training beyond this point invites injury and overtraining.
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <span class="week-tag">WEEK 1: HEAVY</span>
+            <h3>Initial Stimulation</h3>
+            <p><strong>Workout 1:</strong> Squats (2-8 reps)<br><small>Calves, Extensions, Curls</small></p>
+            <p><strong>Workout 2:</strong> Bench Press (2-8 reps)<br><small>Flies, Incline Work, Rows</small></p>
+        </div>
+
+        <div class="card">
+            <span class="week-tag">WEEK 2: LEG CYCLE</span>
+            <h3>Hypertrophy & Rest</h3>
+            <p><strong>Workout 1:</strong> Leg Press (10-15 reps)<br><small>Calves, Extensions, Curls</small></p>
+            <p><strong>Workout 2:</strong> SYSTEM REST<br><small>Shoulder Therapy & CNS Recovery</small></p>
+        </div>
+
+        <div class="card">
+            <span class="week-tag">WEEK 3: UPPER COMPLETION</span>
+            <h3>Structural Balance</h3>
+            <p><strong>Workout 1:</strong> Seated Rows (2-8 reps)<br><small>Single Arm/Double Arm Variations</small></p>
+            <p><strong>Workout 2:</strong> Dips (10-15 reps)<br><small>Tricep Press, Cable Flies, Rows</small></p>
+        </div>
+
+        <div class="card">
+            <span class="week-tag">WEEK 4: BACK & RECOVERY</span>
+            <h3>Final Supercompensation</h3>
+            <p><strong>Workout 1:</strong> Lat Pull-downs (10-15 reps)<br><small>Single Arm Focus</small></p>
+            <p><strong>Workout 2:</strong> SYSTEM PREP<br><small>Preparing for the Heavy Squat Cycle</small></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        "The extra days are where the growth happens. Train with intensity, recover with purpose."
+    </div>
+</div>
+
+</body>
+</html>
+Get Outlook for iOS
